@@ -1,20 +1,18 @@
-<<<<<<< HEAD
-# smart_app_ayaelhaydouni
+# Smart App Aya El Haydouni
 
-A new Flutter project.
+## Description
+Une application Flutter intelligente utilisant Firebase et TensorFlow Lite.
 
-## Getting Started
+## Installation
+1. Clonez le dépôt :
+   ```bash
+   git clone https://github.com/votre-utilisateur/smart_app_ayaelhaydouni.git
+   cd smart_app_ayaelhaydouni
+2. Installez les dépendances :
+     flutter pub get
+3. Configurez Firebase et ajoutez vos clés API dans un fichier .env.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# SmartApp
->>>>>>> a45e3fb2f9244bf0e62a0c9f03df421909117dc1
+4.Lancez l'application :
+flutter run
+Auteur
+Aya El Haydouni
