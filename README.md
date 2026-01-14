@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # smart_app_ayaelhaydouni
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# SmartApp
+>>>>>>> a45e3fb2f9244bf0e62a0c9f03df421909117dc1
