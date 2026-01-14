@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490469008404",
+    "project_id": "smartapp-d2176",
+    "storage_bucket": "smartapp-d2176.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490469008404:android:fa0e9a381ff9a414993301",
+        "android_client_info": {
+          "package_name": "Com.AyaElhaydouni.smart_app_ayaelhaydouni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD88I4S6Q_a_-ibw6S9PLoMYusaVcC8qqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
